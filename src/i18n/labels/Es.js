@@ -184,6 +184,7 @@ export const villain = {
     werebunnypolice: 'Policía hombres-conejos',
     gross: 'Bruto',
     darthexcitor: 'Darth Excitador',
+    cuntcitypolice: 'Policía de Villacoño',
 
     fallback: 'Mondo {{world}} nemico',
     event: 'Evento',

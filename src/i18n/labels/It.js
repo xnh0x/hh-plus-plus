@@ -218,6 +218,7 @@ export const villain = {
     pandorawitch: 'Strega Pandora',
     werebunnypolice: 'Polizia del Conigli Mannari',
     daddy: 'Papy',
+    cuntcitypolice: 'Polizia di Figapoli',
 
     fallback: 'Troll mondo {{world}}',
     event: 'Evento',

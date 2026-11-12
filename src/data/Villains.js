@@ -350,6 +350,22 @@ export default {
             },],
             ico: '23001-ef662faa3241a8462c6c739a2c180b73',
         },
+        {
+            key: 'cuntcitypolice',
+            adventure: 4,
+            opponent: 25,
+            world: 27,
+            girls: {
+                1: ['317951069', '373117755', '954915814'],
+                2: [],
+                3: []
+            },
+            gems: [{
+                element: 'all',
+                amount: 3,
+            },],
+            ico: '25001-a3f0ea582f2bfe4f3e3b4913d583159a',
+        },
     ],
     GH: [
         {

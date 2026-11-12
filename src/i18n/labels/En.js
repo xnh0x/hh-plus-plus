@@ -183,6 +183,8 @@ export const villain = {
     venamkharney: 'Venam Kharney',
     // monster
     stheno: 'Stheno',
+    // cunt city
+    cuntcitypolice: 'Cunt City Police',
 
     edward: 'Edward',
     edernas: 'Edernas',
