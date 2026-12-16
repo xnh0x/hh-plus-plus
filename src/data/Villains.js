@@ -366,6 +366,22 @@ export default {
             },],
             ico: '25001-a3f0ea582f2bfe4f3e3b4913d583159a',
         },
+        {
+            key: 'assakamiddlemanagement',
+            adventure: 5,
+            opponent: 26,
+            world: 28,
+            girls: {
+                1: ['285145595', '790751044', '971979863'],
+                2: [],
+                3: []
+            },
+            gems: [{
+                element: 'all',
+                amount: 3,
+            },],
+            ico: '26001-db240e74cca8eb8a806fe2bcb708776d',
+        },
     ],
     GH: [
         {

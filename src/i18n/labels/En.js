@@ -185,6 +185,8 @@ export const villain = {
     stheno: 'Stheno',
     // cunt city
     cuntcitypolice: 'Cunt City Police',
+    // futa punk
+    assakamiddlemanagement: 'Assaka Middle Management',
 
     edward: 'Edward',
     edernas: 'Edernas',
